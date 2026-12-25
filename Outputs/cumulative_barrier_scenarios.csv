@@ -1,0 +1,6 @@
+Scenario,ML Value,Cumulative gain
+Dry Port (as-is),6.7,6.7
++ Data completeness,6.9,0.20000000000000018
++ Data + Volume variance,8.0,1.0999999999999996
++ Data + Variance + Daily report,5.3,-2.7
+Seaport (reference),52.5,47.2
